@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits - MaFood</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="font-sans text-mafood-dark bg-mafood-light">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="logo_MAF.png" alt="MaFood Logo" class="h-10">
+                <span class="text-2xl font-bold text-mafood-green">MaFood</span>
+            </a>
+            <nav class="hidden md:flex gap-8">
+                <a href="index.html" class="text-gray-600 hover:text-mafood-green font-medium transition">Accueil</a>
+                <a href="products.html" class="text-mafood-green font-bold transition">Nos Produits</a>
+                <a href="about.html" class="text-gray-600 hover:text-mafood-green font-medium transition">À Propos</a>
+                <a href="contact.html" class="text-gray-600 hover:text-mafood-green font-medium transition">Contact</a>
+            </nav>
+            <a href="order.html"
+                class="bg-mafood-orange text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition shadow-md">
+                Commander
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="bg-green-50 py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold text-mafood-dark font-serif mb-4">Nos Produits Naturels</h1>
+            <p class="text-gray-600 max-w-2xl mx-auto">Explorez notre gamme complète de fruits séchés et d'épices,
+                sélectionnés pour leur qualité exceptionnelle.</p>
+        </div>
+    </section>
+
+    <!-- Filters & Grid -->
+    <section class="py-12 container mx-auto px-4">
+
+        <!-- Filters -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <button class="px-6 py-2 rounded-full bg-mafood-green text-white font-semibold shadow-md">Tous</button>
+            <button
+                class="px-6 py-2 rounded-full bg-white text-gray-600 hover:bg-gray-100 font-semibold shadow-sm border border-gray-200 transition">Épices</button>
+            <button
+                class="px-6 py-2 rounded-full bg-white text-gray-600 hover:bg-gray-100 font-semibold shadow-sm border border-gray-200 transition">Fruits
+                Séchés</button>
+            <button
+                class="px-6 py-2 rounded-full bg-white text-gray-600 hover:bg-gray-100 font-semibold shadow-sm border border-gray-200 transition">Farines</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+            <!-- Product Card 1 -->
+            <a href="product-detail.html?id=gingembre-moulu"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="gingembre-moulu.jpg" alt="Gingembre Moulu"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <span
+                        class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">Bio</span>
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Gingembre Moulu</h3>
+                    <p class="text-gray-500 text-sm mb-3">Épice pure</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">5.00 €</span>
+                        <span class="text-sm text-gray-400">100g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 2 -->
+            <a href="product-detail.html?id=curcuma"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="Epice-Curcuma.jpg" alt="Curcuma"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Curcuma</h3>
+                    <p class="text-gray-500 text-sm mb-3">Épice pure</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">4.50 €</span>
+                        <span class="text-sm text-gray-400">100g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 3 -->
+            <a href="product-detail.html?id=ananas-seche"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="ananas-sec.jpg" alt="Ananas Séché"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Ananas Séché</h3>
+                    <p class="text-gray-500 text-sm mb-3">Fruit séché</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">6.00 €</span>
+                        <span class="text-sm text-gray-400">150g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 4 -->
+            <a href="product-detail.html?id=papaye-sechee"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="papaye-sec.jpg" alt="Papaye Séchée"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Papaye Séchée</h3>
+                    <p class="text-gray-500 text-sm mb-3">Fruit séché</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">5.50 €</span>
+                        <span class="text-sm text-gray-400">150g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 5 -->
+            <a href="product-detail.html?id=ail-semoule"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="ail-semoule-.jpg" alt="Ail Semoule"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Ail Semoule</h3>
+                    <p class="text-gray-500 text-sm mb-3">Condiment</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">3.50 €</span>
+                        <span class="text-sm text-gray-400">80g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 6 -->
+            <a href="product-detail.html?id=prune-sechee"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="prune-sec.JPG" alt="Prune Séchée"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Prune Séchée</h3>
+                    <p class="text-gray-500 text-sm mb-3">Fruit séché</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">4.00 €</span>
+                        <span class="text-sm text-gray-400">120g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 7 -->
+            <a href="product-detail.html?id=banane-douce"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="banane-douce.jpg" alt="Banane Douce"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Banane Douce</h3>
+                    <p class="text-gray-500 text-sm mb-3">Fruit séché</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">3.80 €</span>
+                        <span class="text-sm text-gray-400">100g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 8 -->
+            <a href="product-detail.html?id=oignon-sec"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="oignon-sec.jpg" alt="Oignon Sec"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Oignon Sec</h3>
+                    <p class="text-gray-500 text-sm mb-3">Condiment</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">3.00 €</span>
+                        <span class="text-sm text-gray-400">90g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 9 -->
+            <a href="product-detail.html?id=avocat"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="Avocat.jpg" alt="Avocat"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Avocat</h3>
+                    <p class="text-gray-500 text-sm mb-3">Fruit Frais</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">2.50 €</span>
+                        <span class="text-sm text-gray-400">Pièce</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 10 -->
+            <a href="product-detail.html?id=ail-poudre"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="ail-poudre.jpg" alt="Ail Poudre"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Ail Poudre</h3>
+                    <p class="text-gray-500 text-sm mb-3">Condiment</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">3.20 €</span>
+                        <span class="text-sm text-gray-400">80g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 11 -->
+            <a href="product-detail.html?id=poivre-noir"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="poivre-noir.jpg" alt="Poivre Noir"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Poivre Noir</h3>
+                    <p class="text-gray-500 text-sm mb-3">Épice</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">4.00 €</span>
+                        <span class="text-sm text-gray-400">100g</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product Card 12 -->
+            <a href="product-detail.html?id=poivre-blanc"
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition group block">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="poivre-blanc.jpg" alt="Poivre Blanc"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-5">
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Poivre Blanc</h3>
+                    <p class="text-gray-500 text-sm mb-3">Épice</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-mafood-orange">4.20 €</span>
+                        <span class="text-sm text-gray-400">100g</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- End Product Grid -->
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-mafood-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <img src="logo_MAF_blanc.png" alt="MaFood Logo" class="h-8">
+                        <span class="text-xl font-bold">MaFood</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Votre source de confiance pour des produits naturels et
+                        authentiques.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Navigation</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-mafood-green transition">Accueil</a></li>
+                        <li><a href="products.html" class="hover:text-mafood-green transition">Produits</a></li>
+                        <li><a href="about.html" class="hover:text-mafood-green transition">À Propos</a></li>
+                        <li><a href="contact.html" class="hover:text-mafood-green transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Produits</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-mafood-green transition">Épices</a></li>
+                        <li><a href="#" class="hover:text-mafood-green transition">Fruits Séchés</a></li>
+                        <li><a href="#" class="hover:text-mafood-green transition">Farines</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            contact@mafood.com
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            +237 678 66 25 54
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-mafood-green font-semibold">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            Livraison Zone CEMAC
+                        </li>
+                        <li class="mt-4">
+                            <img src="contact.png" alt="Contact Info" class="max-w-[150px] rounded bg-white p-1">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-500 text-sm">
+                &copy; 2023 MaFood. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
