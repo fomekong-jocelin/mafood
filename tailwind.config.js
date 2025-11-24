@@ -4,14 +4,17 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'mafood-green': '#4CAF50', // Example green, will refine
-        'mafood-orange': '#FF9800', // Example orange
+        'mafood-green': '#4CAF50', // Keeping existing green as secondary/nature
+        'mafood-orange': '#FF7800', // Munfirm Primary Orange
         'mafood-dark': '#333333',
         'mafood-light': '#F5F5F5',
       },
       fontFamily: {
-        sans: ['Outfit', 'sans-serif'],
-        serif: ['Merriweather', 'serif'],
+        sans: ['Nunito', 'sans-serif'],
+        serif: ['Livvic', 'serif'],
+      },
+      borderRadius: {
+        'theme': '7px',
       },
     },
   },
